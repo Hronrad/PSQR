@@ -12,6 +12,8 @@ All four methods see the same noise field, scaled from 0 to 0.08. At 0.04 (Fig. 
 
 ### 3D motion: detector comparison
 
+https://github.com/user-attachments/assets/d11a6d6f-e38e-4150-9b34-0a9ae5f518c4
+
 [Full-resolution MP4](media/motion-3d.mp4) · The QNN in this clip is the motion-adapted phase-coordinate model.
 
 ```sh
