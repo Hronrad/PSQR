@@ -6,7 +6,7 @@ Schmidt-QPP encodes the two eigenvalues of a local structure tensor as the Schmi
 
 ### Gaussian noise: four detectors, one corner
 
-![Same-frame comparison of Logistic, FAST, MLP and Schmidt-QPP as Gaussian noise increases](media/gaussian.gif)
+![Same-frame comparison of Logistic, FAST, MLP and Schmidt-QPP as Gaussian noise increases](media/gaussian-comparison.gif)
 
 All four methods see the same noise field, scaled from 0 to 0.08. At 0.04 (Fig. 2A), all four find the annotated corner; Logistic, FAST, MLP and Schmidt-QPP return 34, 26, 9 and 8 false positives, respectively.
 

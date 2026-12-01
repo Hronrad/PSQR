@@ -104,7 +104,7 @@ def render():
         frames.append(frame(image, gt, detectors(image), sigma))
     durations = [130] * len(frames)
     durations[0], durations[20], durations[-1] = 500, 1100, 700
-    path = Path(__file__).parent / "media/gaussian.gif"
+    path = Path(__file__).parent / "media/gaussian-comparison.gif"
     frames[0].save(path, save_all=True, append_images=frames[1:], duration=durations, loop=0, disposal=2)
 
 
